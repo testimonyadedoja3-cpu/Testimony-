@@ -1,0 +1,1021 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b12">
+
+<title>Adedoja Testimony | Graphic Designer & Video Editor</title>
+<meta name="description" content="Professional graphic design, video editing, social media content and creative advertisements by Adedoja Testimony.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg:#090b12;
+  --surface:#111520;
+  --surface2:#171d2a;
+  --text:#f5f6fa;
+  --muted:#a2a9b9;
+  --accent:#a78bfa;
+  --accent2:#55e6c1;
+  --line:rgba(255,255,255,.1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'DM Sans',sans-serif;
+  line-height:1.65;
+  overflow-x:hidden;
+}
+a{text-decoration:none;color:inherit}
+button{font:inherit;cursor:pointer}
+.container{width:min(1160px,90%);margin:auto}
+section{padding:100px 0}
+
+.eyebrow{
+  color:var(--accent2);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:3px;
+  text-transform:uppercase;
+}
+.section-heading{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(32px,5vw,52px);
+  line-height:1.15;
+  margin:12px 0 18px;
+}
+.section-intro{color:var(--muted);max-width:620px}
+.gradient-text{
+  background:linear-gradient(100deg,#b9a1ff,#65e9cb);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  border-radius:50px;
+  padding:14px 23px;
+  font-weight:700;
+  transition:.25s;
+  border:1px solid transparent;
+}
+.btn:hover{transform:translateY(-3px)}
+.btn-primary{background:var(--accent);color:#11101a}
+.btn-outline{border-color:var(--line);color:white}
+
+/* NAVIGATION */
+header{
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(9,11,18,.92);
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--line);
+}
+nav{
+  min-height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+.logo{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:21px;
+  font-weight:800;
+}
+.logo span{color:var(--accent2)}
+.nav-links{display:flex;gap:25px;align-items:center}
+.nav-links a{font-size:13px;color:var(--muted)}
+.nav-links a:hover{color:white}
+.menu-btn{
+  display:none;background:none;border:0;color:white;font-size:25px;
+}
+
+/* HERO */
+.hero{
+  min-height:680px;
+  display:flex;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+}
+.hero:before{
+  content:"";
+  position:absolute;
+  width:600px;height:600px;
+  background:#7651cf;
+  filter:blur(180px);
+  opacity:.17;
+  top:0;right:-180px;
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:60px;
+  align-items:center;
+  position:relative;
+}
+.hero h1{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(48px,7vw,82px);
+  line-height:1.04;
+  letter-spacing:-3px;
+  margin:23px 0;
+}
+.hero-description{
+  max-width:560px;
+  color:var(--muted);
+  font-size:17px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+.hero-note{margin-top:28px;color:var(--muted);font-size:12px}
+.hero-visual{
+  position:relative;
+  min-height:420px;
+  display:grid;
+  place-items:center;
+}
+.visual-main{
+  width:100%;
+  max-width:410px;
+  aspect-ratio:4/5;
+  border-radius:30px;
+  background:
+    radial-gradient(circle at 30% 25%,#7962cf,transparent 38%),
+    radial-gradient(circle at 80% 80%,#176b66,transparent 40%),
+    linear-gradient(145deg,#22283d,#10131e);
+  border:1px solid rgba(255,255,255,.15);
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  padding:28px;
+  transform:rotate(2deg);
+  box-shadow:0 35px 100px #0008;
+}
+.visual-top{font-size:12px;letter-spacing:3px;color:#c4c4da}
+.visual-title{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:48px;
+  font-weight:800;
+  line-height:1.05;
+}
+.visual-bottom{font-size:13px;color:#d2d7e4}
+.float-card{
+  position:absolute;
+  background:#202737;
+  border:1px solid var(--line);
+  border-radius:15px;
+  padding:14px 18px;
+  box-shadow:0 15px 40px #0008;
+  font-size:12px;
+}
+.float-one{top:45px;left:-30px}
+.float-two{bottom:45px;right:-20px}
+
+/* ABOUT */
+.about-grid{
+  display:grid;
+  grid-template-columns:.8fr 1.2fr;
+  gap:65px;
+  align-items:center;
+}
+.about-art{
+  min-height:390px;
+  border-radius:28px;
+  padding:30px;
+  background:
+    radial-gradient(circle at 80% 20%,#7961c8,transparent 35%),
+    linear-gradient(135deg,#19263b,#10151f);
+  display:flex;
+  align-items:end;
+}
+.about-art strong{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:46px;
+  line-height:1.05;
+  max-width:300px;
+}
+.about-copy p{color:var(--muted);margin:15px 0}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}
+.skill{
+  background:var(--surface2);
+  border:1px solid var(--line);
+  border-radius:50px;
+  padding:8px 14px;
+  font-size:12px;
+}
+
+/* SERVICES */
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+  margin-top:40px;
+}
+.service-card{
+  padding:27px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:20px;
+  transition:.3s;
+}
+.service-card:hover{
+  transform:translateY(-7px);
+  border-color:#a78bfa77;
+}
+.service-icon{font-size:30px;margin-bottom:20px}
+.service-card h3{font-family:'Space Grotesk',sans-serif;font-size:20px}
+.service-card p{color:var(--muted);font-size:14px;margin-top:10px}
+
+/* PORTFOLIO */
+.portfolio-section{background:#0c0f18}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0}
+.filter{
+  border:1px solid var(--line);
+  background:var(--surface);
+  color:var(--muted);
+  border-radius:40px;
+  padding:10px 18px;
+  font-size:13px;
+}
+.filter.active,.filter:hover{
+  color:#10121a;
+  background:var(--accent2);
+  border-color:var(--accent2);
+}
+.projects-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+.project{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:18px;
+  overflow:hidden;
+  transition:.3s;
+}
+.project:hover{transform:translateY(-6px)}
+.project[hidden]{display:none}
+.project-art{
+  height:230px;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+  padding:20px;
+}
+.project-art:before{
+  content:"";
+  position:absolute;
+  width:180px;height:180px;
+  border-radius:50%;
+  background:#ffffff19;
+  filter:blur(35px);
+}
+.art-content{
+  position:relative;
+  z-index:1;
+  text-align:center;
+  width:100%;
+}
+.art-content small{
+  font-size:10px;
+  letter-spacing:3px;
+  font-weight:700;
+}
+.art-content strong{
+  display:block;
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(23px,3vw,38px);
+  line-height:1.05;
+  margin-top:12px;
+  text-shadow:0 4px 20px #0008;
+}
+.art-content em{
+  display:block;
+  font-style:normal;
+  font-size:11px;
+  margin-top:12px;
+  letter-spacing:2px;
+}
+.art-purple{background:linear-gradient(135deg,#542e83,#17182e)}
+.art-green{background:linear-gradient(135deg,#07594e,#122a31)}
+.art-orange{background:linear-gradient(135deg,#a04420,#351c28)}
+.art-blue{background:linear-gradient(135deg,#163b78,#10152f)}
+.art-pink{background:linear-gradient(135deg,#8d3569,#321e48)}
+.art-gold{background:linear-gradient(135deg,#92702b,#302319)}
+.art-red{background:linear-gradient(135deg,#8e252a,#261521)}
+.art-cyan{background:linear-gradient(135deg,#176b83,#14233b)}
+.art-dark{background:linear-gradient(135deg,#33364a,#11131e)}
+.project-info{padding:20px}
+.project-info h3{font-family:'Space Grotesk',sans-serif;font-size:17px}
+.project-info p{color:var(--muted);font-size:13px;margin:6px 0 12px}
+.project-meta{
+  font-size:10px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  color:var(--accent2);
+}
+.project-disclaimer{
+  color:var(--muted);
+  font-size:12px;
+  margin-top:25px;
+}
+
+/* PROCESS */
+.process-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+  margin-top:40px;
+}
+.process-card{
+  padding:23px;
+  border-top:2px solid var(--accent);
+  background:var(--surface);
+  border-radius:0 0 15px 15px;
+}
+.process-card span{color:var(--accent2);font-size:12px}
+.process-card h3{margin:13px 0 8px;font-size:17px}
+.process-card p{font-size:13px;color:var(--muted)}
+
+/* TOOLS */
+.tools-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+  margin-top:35px;
+}
+.tool{
+  text-align:center;
+  padding:22px 10px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:15px;
+}
+.tool strong{display:block;margin-top:8px}
+.tool span{font-size:25px}
+
+/* CONTACT */
+.contact-box{
+  padding:65px;
+  border-radius:30px;
+  background:
+    radial-gradient(circle at 90% 10%,#6853a5,transparent 38%),
+    linear-gradient(130deg,#192c39,#17172d);
+  border:1px solid var(--line);
+}
+.contact-box h2{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(35px,5vw,58px);
+  line-height:1.1;
+  max-width:700px;
+  margin:15px 0;
+}
+.contact-box p{color:#c1c7d4;max-width:570px}
+.contact-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+footer{
+  padding:30px 0;
+  border-top:1px solid var(--line);
+  color:var(--muted);
+  font-size:12px;
+}
+.footer-row{
+  display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
+}
+
+/* ANIMATIONS */
+.reveal{
+  opacity:0;
+  transform:translateY(22px);
+  transition:opacity .7s,transform .7s;
+}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+@media(max-width:850px){
+  .hero-grid,.about-grid{grid-template-columns:1fr}
+  .hero{padding:70px 0}
+  .hero-visual{min-height:360px}
+  .about-art{min-height:300px}
+  .services-grid,.projects-grid{grid-template-columns:repeat(2,1fr)}
+  .process-grid{grid-template-columns:repeat(2,1fr)}
+  .tools-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+  section{padding:70px 0}
+  .menu-btn{display:block}
+  .nav-links{
+    display:none;
+    position:absolute;
+    top:76px;left:0;right:0;
+    background:#10141e;
+    padding:25px 5%;
+    flex-direction:column;
+    align-items:flex-start;
+    border-bottom:1px solid var(--line);
+  }
+  .nav-links.open{display:flex}
+  .hero h1{letter-spacing:-2px}
+  .services-grid,.projects-grid{grid-template-columns:1fr}
+  .process-grid{grid-template-columns:1fr 1fr}
+  .contact-box{padding:32px 22px}
+  .float-one{left:-5px}
+  .float-two{right:-5px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav class="container">
+<a href="#home" class="logo">TESTIMONY<span>.</span></a>
+<button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+<div class="nav-links" id="navLinks">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#portfolio">Projects</a>
+<a href="#tools">Tools</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+<div class="container hero-grid">
+<div class="reveal">
+<div class="eyebrow">VIDEO EDITOR · GRAPHIC DESIGNER</div>
+<h1>Stories that <span class="gradient-text">move people.</span></h1>
+<p class="hero-description">
+I transform ideas into engaging visual experiences through
+creative video editing, professional graphic design,
+motion graphics and digital content creation.
+</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="#portfolio">Explore My Work ↗</a>
+<a class="btn btn-outline" href="#contact">Hire Me</a>
+</div>
+<div class="hero-note">
+VIDEO EDITING · GRAPHIC DESIGN · CREATIVE CONTENT
+</div>
+</div>
+
+<div class="hero-visual reveal">
+<div class="visual-main">
+<div class="visual-top">AT / CREATIVE STUDIO</div>
+<div>
+<div class="eyebrow">IDEA → STORY → IMPACT</div>
+<div class="visual-title">MAKE<br>IT<br>MATTER.</div>
+</div>
+<div class="visual-bottom">
+Adedoja Testimony<br>Creative Video Editor & Designer
+</div>
+</div>
+<div class="float-card float-one">✦ Creative Thinking</div>
+<div class="float-card float-two">▶ Visual Storytelling</div>
+</div>
+</div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+<div class="container about-grid">
+<div class="about-art reveal">
+<strong>CREATIVITY<br>MEETS<br>STRATEGY.</strong>
+</div>
+
+<div class="about-copy reveal">
+<div class="eyebrow">GET TO KNOW ME</div>
+<h2 class="section-heading">
+Making Every <span class="gradient-text">Frame Count.</span>
+</h2>
+
+<p>
+I'm Adedoja Testimony, a digital creative focused on
+video editing, graphic design and visual storytelling.
+</p>
+
+<p>
+I enjoy transforming raw footage, creative ideas and
+business messages into polished visual content that
+captures attention and communicates clearly.
+</p>
+
+<p>
+My aim is to help businesses, brands and content creators
+present their ideas professionally across digital platforms.
+</p>
+
+<div class="skills">
+<span class="skill">Video Editing</span>
+<span class="skill">Graphic Design</span>
+<span class="skill">Visual Storytelling</span>
+<span class="skill">Social Media Content</span>
+<span class="skill">Motion Graphics</span>
+<span class="skill">AI Creative Tools</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section id="services">
+<div class="container">
+<div class="eyebrow">WHAT I OFFER</div>
+<h2 class="section-heading">
+Creative solutions for <span class="gradient-text">your brand.</span>
+</h2>
+<p class="section-intro">
+Visual content designed to help your business communicate,
+connect and stand out.
+</p>
+
+<div class="services-grid">
+
+<article class="service-card reveal">
+<div class="service-icon">🎬</div>
+<h3>Video Editing</h3>
+<p>Creative editing, clean cuts, transitions, pacing, effects and storytelling.</p>
+</article>
+
+<article class="service-card reveal">
+<div class="service-icon">📱</div>
+<h3>Short-Form Videos</h3>
+<p>Engaging Instagram Reels, TikTok videos and YouTube Shorts.</p>
+</article>
+
+<article class="service-card reveal">
+<div class="service-icon">✨</div>
+<h3>AI Video Ads</h3>
+<p>AI-assisted product advertising concepts, visual storytelling and promotional content.</p>
+</article>
+
+<article class="service-card reveal">
+<div class="service-icon">🎨</div>
+<h3>Graphic Design</h3>
+<p>Professional social media graphics, flyers, posters and digital advertisements.</p>
+</article>
+
+<article class="service-card reveal">
+<div class="service-icon">▶</div>
+<h3>YouTube Thumbnails</h3>
+<p>Eye-catching thumbnail concepts with clear messaging and strong visual hierarchy.</p>
+</article>
+
+<article class="service-card reveal">
+<div class="service-icon">🎵</div>
+<h3>Sound Design</h3>
+<p>Music selection, sound effects, captions and audio synchronization.</p>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- PORTFOLIO SECTION -->
+<section class="portfolio-section" id="portfolio">
+<div class="container">
+<div class="eyebrow">MY CREATIVE WORK</div>
+<h2 class="section-heading">
+Selected <span class="gradient-text">Projects.</span>
+</h2>
+<p class="section-intro">
+Explore creative concepts across video editing, graphic design,
+advertising and thumbnail design.
+</p>
+
+<div class="filters">
+<button class="filter active" data-filter="all">All Projects</button>
+<button class="filter" data-filter="video">Video Editing</button>
+<button class="filter" data-filter="graphic">Graphic Design</button>
+<button class="filter" data-filter="thumbnail">Thumbnails</button>
+<button class="filter" data-filter="ads">Product Ads</button>
+</div>
+
+<div class="projects-grid" id="projectsGrid">
+
+<!-- VIDEO PROJECTS -->
+<article class="project reveal" data-category="video ads">
+<div class="project-art art-purple"><div class="art-content">
+<small>PREMIUM PRODUCT AD</small>
+<strong>YOUR<br>SIGNATURE<br>SCENT.</strong>
+<em>PERFUME CAMPAIGN</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">Video Editing · Product Ad</span>
+<h3>Perfume Product Advertisement</h3>
+<p>Luxury-inspired UGC advertising concept.</p>
+</div></article>
+
+<article class="project reveal" data-category="video">
+<div class="project-art art-green"><div class="art-content">
+<small>FOOD PROMOTION</small>
+<strong>FRESH.<br>HOT.<br>DELICIOUS.</strong>
+<em>ORDER TODAY</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">Video Editing · Business</span>
+<h3>Restaurant Promotional Video</h3>
+<p>Food-focused promotional video concept.</p>
+</div></article>
+
+<article class="project reveal" data-category="video">
+<div class="project-art art-blue"><div class="art-content">
+<small>TECH SHOWCASE</small>
+<strong>THE<br>FUTURE<br>IS HERE.</strong>
+<em>PRODUCT FEATURES</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">Video Editing · Technology</span>
+<h3>Technology Showcase</h3>
+<p>Product feature and technology video concept.</p>
+</div></article>
+
+<article class="project reveal" data-category="video">
+<div class="project-art art-orange"><div class="art-content">
+<small>CREATOR CONTENT</small>
+<strong>YOUR<br>STORY<br>STARTS HERE.</strong>
+<em>YOUTUBE INTRO</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">Video Editing · Motion</span>
+<h3>YouTube Intro Concept</h3>
+<p>Creator identity and animated intro concept.</p>
+</div></article>
+
+<article class="project reveal" data-category="video">
+<div class="project-art art-cyan"><div class="art-content">
+<small>TRAVEL STORY</small>
+<strong>EXPLORE<br>THE<br>WORLD.</strong>
+<em>TRAVEL REEL</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">Video Editing · Reels</span>
+<h3>Travel Story Reel</h3>
+<p>Short-form visual storytelling concept.</p>
+</div></article>
+
+<article class="project reveal" data-category="video ads">
+<div class="project-art art-pink"><div class="art-content">
+<small>FASHION CAMPAIGN</small>
+<strong>OWN<br>YOUR<br>STYLE.</strong>
+<em>NEW COLLECTION</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">Video Editing · Advertising</span>
+<h3>Fashion Promotional Video</h3>
+<p>Fashion brand social advertisement concept.</p>
+</div></article>
+
+<!-- GRAPHIC DESIGN PROJECTS -->
+<article class="project reveal" data-category="graphic">
+<div class="project-art art-orange"><div class="art-content">
+<small>RESTAURANT DESIGN</small>
+<strong>DELICIOUS<br>EVERY<br>DAY.</strong>
+<em>WEEKEND SPECIAL</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">Graphic Design · Food</span>
+<h3>Restaurant Social Media Design</h3>
+<p>Promotional graphics for a restaurant brand.</p>
+</div></article>
+
+<article class="project reveal" data-category="graphic">
+<div class="project-art art-pink"><div class="art-content">
+<small>FASHION BRAND</small>
+<strong>NEW<br>COLLECTION</strong>
+<em>STYLE YOUR WAY</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">Graphic Design · Fashion</span>
+<h3>Fashion Sale Advertisement</h3>
+<p>Fashion campaign and product promotion concept.</p>
+</div></article>
+
+<article class="project reveal" data-category="graphic">
+<div class="project-art art-blue"><div class="art-content">
+<small>REAL ESTATE</small>
+<strong>FIND YOUR<br>DREAM<br>HOME.</strong>
+<em>YOUR NEXT ADDRESS</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">Graphic Design · Property</span>
+<h3>Real Estate Advertisement</h3>
+<p>Property marketing graphic concept.</p>
+</div></article>
+
+<article class="project reveal" data-category="graphic">
+<div class="project-art art-green"><div class="art-content">
+<small>FITNESS CAMPAIGN</small>
+<strong>NO<br>EXCUSES.</strong>
+<em>START TODAY</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">Graphic Design · Fitness</span>
+<h3>Fitness Social Media Design</h3>
+<p>Gym and fitness promotional graphics.</p>
+</div></article>
+
+<article class="project reveal" data-category="graphic">
+<div class="project-art art-purple"><div class="art-content">
+<small>BUSINESS BRANDING</small>
+<strong>GROW<br>YOUR<br>BUSINESS.</strong>
+<em>BUILD YOUR BRAND</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">Graphic Design · Business</span>
+<h3>Business Promotional Design</h3>
+<p>Corporate social media announcement concept.</p>
+</div></article>
+
+<article class="project reveal" data-category="graphic">
+<div class="project-art art-red"><div class="art-content">
+<small>EVENT PROMOTION</small>
+<strong>ONE<br>BIG<br>EXPERIENCE.</strong>
+<em>LIVE EVENT</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">Graphic Design · Events</span>
+<h3>Event and Concert Flyer</h3>
+<p>Event promotional poster concept.</p>
+</div></article>
+
+<!-- YOUTUBE THUMBNAILS -->
+<article class="project reveal" data-category="thumbnail">
+<div class="project-art art-gold"><div class="art-content">
+<small>YOUTUBE THUMBNAIL</small>
+<strong>I MADE<br>$1,000<br>ONLINE!</strong>
+<em>MAKE MONEY ONLINE</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">Thumbnail · Finance</span>
+<h3>Make Money Online Thumbnail</h3>
+<p>Bold thumbnail concept for a creator video.</p>
+</div></article>
+
+<article class="project reveal" data-category="thumbnail">
+<div class="project-art art-purple"><div class="art-content">
+<small>YOUTUBE THUMBNAIL</small>
+<strong>10 AI<br>TOOLS YOU<br>NEED!</strong>
+<em>TECHNOLOGY</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">Thumbnail · Technology</span>
+<h3>AI Tools Thumbnail</h3>
+<p>Technology and AI video thumbnail concept.</p>
+</div></article>
+
+<article class="project reveal" data-category="thumbnail">
+<div class="project-art art-cyan"><div class="art-content">
+<small>YOUTUBE THUMBNAIL</small>
+<strong>24 HOURS<br>IN LAGOS!</strong>
+<em>TRAVEL VLOG</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">Thumbnail · Travel</span>
+<h3>Lagos Travel Thumbnail</h3>
+<p>Travel and lifestyle video concept.</p>
+</div></article>
+
+<article class="project reveal" data-category="thumbnail">
+<div class="project-art art-green"><div class="art-content">
+<small>YOUTUBE THUMBNAIL</small>
+<strong>30 DAYS<br>FITNESS<br>CHALLENGE</strong>
+<em>FITNESS</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">Thumbnail · Fitness</span>
+<h3>Fitness Challenge Thumbnail</h3>
+<p>Fitness video thumbnail concept.</p>
+</div></article>
+
+<article class="project reveal" data-category="thumbnail">
+<div class="project-art art-red"><div class="art-content">
+<small>YOUTUBE THUMBNAIL</small>
+<strong>THE TRUTH<br>ABOUT<br>MONEY!</strong>
+<em>PODCAST</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">Thumbnail · Podcast</span>
+<h3>Podcast Thumbnail</h3>
+<p>Bold discussion and podcast thumbnail concept.</p>
+</div></article>
+
+<article class="project reveal" data-category="thumbnail">
+<div class="project-art art-dark"><div class="art-content">
+<small>YOUTUBE THUMBNAIL</small>
+<strong>HOW I<br>STARTED<br>MY BUSINESS</strong>
+<em>ENTREPRENEURSHIP</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">Thumbnail · Business</span>
+<h3>Entrepreneurship Thumbnail</h3>
+<p>Business storytelling thumbnail concept.</p>
+</div></article>
+
+<!-- PRODUCT ADVERTISEMENTS -->
+<article class="project reveal" data-category="ads">
+<div class="project-art art-purple"><div class="art-content">
+<small>BEAUTY CAMPAIGN</small>
+<strong>GLOW<br>WITH<br>CONFIDENCE.</strong>
+<em>SKINCARE AD</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">AI Ad · Beauty</span>
+<h3>Skincare Product Campaign</h3>
+<p>Beauty product advertising concept.</p>
+</div></article>
+
+<article class="project reveal" data-category="ads">
+<div class="project-art art-gold"><div class="art-content">
+<small>PRODUCT CAMPAIGN</small>
+<strong>POWER<br>YOUR<br>DAY.</strong>
+<em>GADGET PROMOTION</em>
+</div></div>
+<div class="project-info">
+<span class="project-meta">AI Ad · Electronics</span>
+<h3>Gadget Product Advertisement</h3>
+<p>Modern product promotion concept.</p>
+</div></article>
+
+</div>
+
+<p class="project-disclaimer">
+These are illustrative portfolio concepts. Replace them with your
+actual finished designs and video samples before presenting them
+as completed client work.
+</p>
+</div>
+</section>
+
+<!-- WORK PROCESS -->
+<section id="process">
+<div class="container">
+<div class="eyebrow">HOW I WORK</div>
+<h2 class="section-heading">
+From idea to <span class="gradient-text">finished product.</span>
+</h2>
+<p class="section-intro">
+A simple and organized creative process for every project.
+</p>
+
+<div class="process-grid">
+<div class="process-card reveal">
+<span>01 / DISCOVER</span>
+<h3>Understand</h3>
+<p>I learn about your goals, audience and creative direction.</p>
+</div>
+<div class="process-card reveal">
+<span>02 / PLAN</span>
+<h3>Conceptualize</h3>
+<p>I organize the ideas and establish the visual approach.</p>
+</div>
+<div class="process-card reveal">
+<span>03 / CREATE</span>
+<h3>Design & Edit</h3>
+<p>I develop the creative work with attention to detail.</p>
+</div>
+<div class="process-card reveal">
+<span>04 / DELIVER</span>
+<h3>Finalize</h3>
+<p>I review the work and prepare the agreed deliverables.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TOOLS -->
+<section id="tools">
+<div class="container">
+<div class="eyebrow">MY CREATIVE TOOLKIT</div>
+<h2 class="section-heading">
+Tools I <span class="gradient-text">work with.</span>
+</h2>
+<p class="section-intro">
+Creative applications that support my design and video editing workflow.
+</p>
+
+<div class="tools-grid">
+<div class="tool"><span>🎞️</span><strong>CapCut</strong></div>
+<div class="tool"><span>🎨</span><strong>Canva</strong></div>
+<div class="tool"><span>✨</span><strong>Kling AI</strong></div>
+<div class="tool"><span>🤖</span><strong>AI Creative Tools</strong></div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+<div class="contact-box reveal">
+<div class="eyebrow">LET'S WORK TOGETHER</div>
+<h2>
+Have an idea? Let's make it <span class="gradient-text">stand out.</span>
+</h2>
+<p>
+Need engaging videos, attractive social media graphics,
+YouTube thumbnails or promotional advertisements?
+Let's discuss your next creative project.
+</p>
+<div class="contact-actions">
+<a class="btn btn-primary"
+href="https://wa.me/2347052571751"
+target="_blank" rel="noopener">
+WhatsApp Me ↗
+</a>
+<a class="btn btn-outline"
+href="mailto:testimonyadedoja3@gmail.com">
+Send Me an Email
+</a>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="container footer-row">
+<div>© <span id="year"></span> Adedoja Testimony. All rights reserved.</div>
+<div>Video Editor · Graphic Designer · Content Creator</div>
+<div><a href="#home">Back to top ↑</a></div>
+</div>
+</footer>
+
+<script>
+// MOBILE NAVIGATION
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+
+menuBtn.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+  menuBtn.textContent =
+    navLinks.classList.contains('open') ? '✕' : '☰';
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuBtn.textContent = '☰';
+  });
+});
+
+// PORTFOLIO FILTERS
+const filters = document.querySelectorAll('.filter');
+const projects = document.querySelectorAll('.project');
+
+filters.forEach(button => {
+  button.addEventListener('click', () => {
+    filters.forEach(item => item.classList.remove('active'));
+    button.classList.add('active');
+
+    const category = button.dataset.filter;
+
+    projects.forEach(project => {
+      const categories = project.dataset.category.split(' ');
+      project.hidden =
+        category !== 'all' && !categories.includes(category);
+    });
+  });
+});
+
+// SCROLL ANIMATIONS
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal').forEach(item => {
+  observer.observe(item);
+});
+
+// CURRENT YEAR
+document.getElementById('year').textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
