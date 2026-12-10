@@ -1,0 +1,24 @@
+
+backend:
+  name: github
+  repo: testimonyadedoja3-cpu/Testimony-
+  branch: main
+
+media_folder: "uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: "projects"
+    label: "Portfolio Projects"
+    folder: "content/projects"
+    create: true
+    slug: "{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+    fields:
+      - { label: "Project Title", name: "title", widget: "string" }
+      - { label: "Category", name: "category", widget: "select", options: ["Web Development", "Video Editing", "Graphic Design", "AI Video Ads"] }
+      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Project Image", name: "image", widget: "image", required: false }
+      - { label: "Video URL", name: "video_url", widget: "string", required: false }
+      - { label: "Project Link", name: "project_url", widget: "string", required: false }
