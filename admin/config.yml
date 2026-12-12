@@ -1,7 +1,7 @@
 
 backend:
-  name: github
-  repo: testimonyadedoja3-cpu/Testimony-
+  name: turbo-github
+  turbo_site_id: df03a8f8-35af-4db6-a0cc-386372a0cb53
   branch: main
 
 media_folder: "uploads"
